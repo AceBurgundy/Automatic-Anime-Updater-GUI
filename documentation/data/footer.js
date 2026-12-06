@@ -20,7 +20,7 @@ window.DOCUMENTATION_ITEMS["data/footer.js"] = {
     {
       "icon_name": "deployed_code",
       "platform_name": "Repository",
-      "url": "https://github.com/AceBurgundy/kyaa_anime_refresher"
+      "url": "https://github.com/AceBurgundy/Automatic-Anime-Updater-GUI"
     },
     {
       "icon_name": "mail",
@@ -65,18 +65,18 @@ window.DOCUMENTATION_ITEMS["data/footer.js"] = {
     {
       "column_title": "Resources & Links",
       "links": [
-        { "label": "GitHub Repository", "url": "https://github.com/AceBurgundy/kyaa_anime_refresher" },
-        { "label": "Standalone CLI Repo", "url": "https://github.com/AceBurgundy/anime-refresher-cli" },
+        { "label": "GitHub Repository", "url": "https://github.com/AceBurgundy/Automatic-Anime-Updater-GUI" },
+        { "label": "Standalone CLI Repo", "url": "https://github.com/AceBurgundy/Anime-Refresher-CLI" },
         { "label": "Author Portfolio", "url": "https://sam-sabalo.vercel.app/" },
         { "label": "Animepahe Portal", "url": "https://animepahe.ru" }
       ]
     }
   ],
   "legal_links": [
-    { "label": "MIT License", "url": "https://github.com/AceBurgundy/kyaa_anime_refresher/blob/main/LICENSE" },
-    { "label": "Repository", "url": "https://github.com/AceBurgundy/kyaa_anime_refresher" },
-    { "label": "Issues & Support", "url": "https://github.com/AceBurgundy/kyaa_anime_refresher/issues" },
-    { "label": "Release v1.1.0", "url": "https://github.com/AceBurgundy/kyaa_anime_refresher/releases" }
+    { "label": "MPL-2.0 License", "url": "https://github.com/AceBurgundy/Automatic-Anime-Updater-GUI/blob/main/LICENSE.md" },
+    { "label": "Repository", "url": "https://github.com/AceBurgundy/Automatic-Anime-Updater-GUI" },
+    { "label": "Issues & Support", "url": "https://github.com/AceBurgundy/Automatic-Anime-Updater-GUI/issues" },
+    { "label": "Release v1.3.0", "url": "https://github.com/AceBurgundy/Automatic-Anime-Updater-GUI/releases" }
   ],
   "copyright_text": "Copyright © 2026 Sam Adrian P. Sabalo (AceBurgundy). Crafted with Material Design 3 guidelines for Flutter and Python."
 };

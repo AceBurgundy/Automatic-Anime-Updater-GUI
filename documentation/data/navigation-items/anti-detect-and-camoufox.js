@@ -85,24 +85,24 @@ window.DOCUMENTATION_ITEMS["data/navigation-items/anti-detect-and-camoufox.js"] 
           "paragraph_text": "When resolving a download link, Kyaa!! navigates the anime mirror's episode page, resolves the obfuscated Kwik player iframe, clears the Cloudflare challenge, and intercepts the direct CDN token before triggering high-speed chunked socket streaming."
         },
         {
-          "heading_title": "Resolution Flow Stages",
+          "heading_title": "Change-Agnostic Semantic Resolution Stages",
           "block_type": "diamond_list",
           "diamond_items": [
             {
-              "highlighted_prefix": "Stage 1 \u2014 Fast Mirror Probe (6s):",
-              "item_description": "Probes primary mirror domains with a 6-second timeout before committing browser resources, instantly pivoting if a domain is blocked or down."
+              "highlighted_prefix": "Stage 1 \u2014 Semantic Mirror Readiness:",
+              "item_description": "Verifies mirror readiness using structural HTML landmarks (nav, main, form, play/anime anchor URL patterns) rather than fragile site-specific CSS IDs or class names."
             },
             {
-              "highlighted_prefix": "Stage 2 \u2014 Iframe Decryption:",
-              "item_description": "Extracts the nested Kwik embed iframe and navigates inside with humanized delays to satisfy client-side JavaScript timers."
+              "highlighted_prefix": "Stage 2 \u2014 Semantic Download Discovery:",
+              "item_description": "Scans play-page anchors for download host patterns (pahe.win, kwik, /f/) and resolution tokens (\\d{3,4}p), falling back to clicking accessible button/role controls matching 'Download' with zero reliance on #downloadMenu or #pickDownload."
             },
             {
-              "highlighted_prefix": "Stage 3 \u2014 Form Submission & Key Extraction:",
-              "item_description": "Identifies the POST form action, generates the session auth cookie, and captures the direct high-bandwidth video stream URL."
+              "highlighted_prefix": "Stage 3 \u2014 State-Driven Interstitial & Form Submission:",
+              "item_description": "Observes redirect URLs, extracts destination /f/ links from anchors or scripts, clicks visible Continue/Proceed/Download controls semantically, and submits the Kwik download form via standard form submit semantics."
             },
             {
-              "highlighted_prefix": "Stage 4 \u2014 Hand-off to Direct Streamer:",
-              "item_description": "Hands the resolved URL and session cookies to an asynchronous chunked HTTP client for blazing-fast multi-megabyte transfers."
+              "highlighted_prefix": "Stage 4 \u2014 Hand-off to Stall-Protected Streamer:",
+              "item_description": "Hands the resolved CDN URL and session cookies to an asynchronous chunked HTTPX client with a 45-second inactivity watchdog and browser-native download fallback."
             }
           ]
         },

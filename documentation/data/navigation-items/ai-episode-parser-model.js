@@ -52,8 +52,8 @@ window.DOCUMENTATION_ITEMS["data/navigation-items/ai-episode-parser-model.js"] =
               "item_description": "If regex confidence is low, or if the string contains multiple numbers (e.g., 'Mob Psycho 100 III 04' or '86 - Eighty Six Part 2 - 12'), the filename is passed to the local LLM running on CPU via llama-cpp-python."
             },
             {
-              "highlighted_prefix": "Stage 3 \u2014 Soft Heuristic Fallback:",
-              "item_description": "If the AI model is not installed or inference fails, Kyaa!! smoothly falls back to standard heuristics without crashing or blocking the download queue."
+              "highlighted_prefix": "Stage 3 \u2014 Season-Guarded Multi-Tier Search & Alias Bridge:",
+              "item_description": "Protects English pronoun 'I' from Roman numeral normalization, enforces strict Season/Act/Part/Cour compatibility so sequels never collide with Season 1, and scores Animepahe candidates against both local folder titles and resolved AniList/Jikan Romaji aliases."
             }
           ]
         },

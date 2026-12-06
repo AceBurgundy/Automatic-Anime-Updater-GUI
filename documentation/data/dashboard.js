@@ -7,14 +7,14 @@ window.DOCUMENTATION_ITEMS["data/dashboard.js"] = {
   "icon_name": "dashboard",
   "header_container": {
     "title": "Kyaa!! Anime Refresher",
-    "description": "The ultimate automated anime episode synchronization engine and anti-detect downloader, featuring an AMOLED Dark Flutter desktop companion, real-time NDJSON event streaming, Camoufox stealth browser automation, and multi-tier mirror failover resilience.",
+    "description": "The ultimate automated anime episode synchronization engine and change-agnostic downloader, featuring an AMOLED Dark Flutter desktop companion, real-time NDJSON event streaming, semantic DOM discovery without brittle CSS IDs/classes, and season-guarded Romaji alias resolution.",
     "badge_list": [
-      { "icon_name": "desktop_windows", "badge_label": "Flutter 3.22+ Desktop" },
-      { "icon_name": "security",        "badge_label": "Camoufox Anti-Detect" },
+      { "icon_name": "desktop_windows", "badge_label": "Flutter 3.24+ Desktop" },
+      { "icon_name": "security",        "badge_label": "Change-Agnostic Scraper" },
       { "icon_name": "terminal",        "badge_label": "Python 3.10+ Backend" },
-      { "icon_name": "psychology",      "badge_label": "Qwen2.5 AI Parser" },
+      { "icon_name": "psychology",      "badge_label": "Season-Guarded AI Parser" },
       { "icon_name": "bolt",            "badge_label": "Fast Mirror Failover" },
-      { "icon_name": "verified",        "badge_label": "Version 1.1.0" }
+      { "icon_name": "verified",        "badge_label": "Version 1.3.0" }
     ],
     "banner_image": { "image_path": "assets/tasks.png", "shrink": false },
     "mockup_card":  { "image_path": "assets/tasks.png", "shrink": false }
